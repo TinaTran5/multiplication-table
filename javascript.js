@@ -3,23 +3,38 @@ function getRowsDesired() {
     return Number(document.getElementById('rows').value)
 }
 
-
 function getColumnsDesired() {
     return Number(document.getElementById('cols').value)
 }
 
-function createWithHtmlTable(rows, cols) {
+function getHighlightValue() {
+    let highlightValue = document.getElementById('highlight').value
+
+    if (highlightValue !== '') {
+        return Number(highlightValue)
+    }
+}
+
+function createWithHtmlTable(rows, cols, highlight) {
     let string
     if (rows && cols) { // if rows/columns are provided
         string = "<table>\n" // build table
 
         for (let row = 1; row <= rows; row++) {
-            string += "<tr>\n" // start row
-
+            if (highlight && highlight === row) {
+                string += "<tr class='highlight'>\n"
+            } else {
+                string += "<tr>\n" // start row
+            }
             for (let col = 1; col <= cols; col++) {
-                string += "<td>" // start cell
-                string += row * col // content
-                string += "</td>\n" // end cell
+                if (highlight && highlight === col) {
+                    string += "<td class='highlight'>\n"
+                } else {
+                    string += "<td>" // start cell
+                }
+
+            string += row * col // content
+            string += "</td>\n" // end cell
             }
             string += "</tr>\n" // end row
         }

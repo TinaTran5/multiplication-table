@@ -58,12 +58,27 @@ section.container {
         table, th, td {
             border: 1px solid black;
             border-collapse: collapse;
-        }
+
+            tr:first-of-type, td:first-of-type, tr:last-of-type, td:last-of-type {
+                background-color: lightblue;
+            }
+
             td {
                 padding: 2px;
                 text-align: center;
                 color: pink;
             }
+
+            .highlight {
+                background-color: darkred;
+                color: white;
+            }
+        }
+
+        tr:hover {
+            background-color: yellow;
+        }
+
     }
 
 }
