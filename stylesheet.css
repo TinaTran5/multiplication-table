@@ -11,6 +11,31 @@ section.container {
     .generate-box {
         display: flex;
         gap: 10px;
+
+        .inputs {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+            label {
+                display: flex;
+                gap: 10px;
+                justify-content: space-between;
+            }
+        }
+
+        button {
+            background-color: pink;
+            border-radius: 10px;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+
+            &:hover {
+                box-shadow: 1px 1px 2px black;
+            }
+        }
+
     }
 
     .inputs {
@@ -23,6 +48,22 @@ section.container {
             gap: 10px;
             justify-content: space-between;
         }
+    }
+
+    #output {
+        overflow: scroll;
+        max-width: 90vw;
+        max-height: 60vh;
+
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+            td {
+                padding: 2px;
+                text-align: center;
+                color: pink;
+            }
     }
 
 }
