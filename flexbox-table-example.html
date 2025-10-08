@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Grid Example</title>
+    <style>
+        section.columns-of-rows {
+            display: flex;
+
+            div {
+                border: 1px solid black;
+            }
+        }
+
+        section.rows-of-columns {
+            border: 1px solid black;
+            padding: 4px;
+
+            div.row {
+                display: flex;
+                justify-content: space-between;
+                border: 1px solid black;
+                padding: 4px;
+
+                div {
+                    border: 1px solid black;
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Tic-tac-toe style grid using three columns of three rows</h1>
+<section class="columns-of-rows">
+    <div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+    <div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+    <div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+</section>
+
+<section class="rows-of-columns">
+    <div class="row">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+
+    <div class="row">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+
+    <div class="row">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+</section>
+</body>
+</html>
