@@ -12,8 +12,6 @@
     <h1>Multiplication Table</h1>
     <h3>Create your own multiplication table that is rendered with an HTML table!</h3>
 
-
-
     <div class="generate-box">
         <div class="inputs">
             <label for="rows" class="rows">Rows:
@@ -27,11 +25,8 @@
                 <input id="highlight" type="number">
             </label>
         </div>
-
-        <button id="generate" onclick="createWithHtmlTable(getRowsDesired(), getColumnsDesired(), getHighlightValue())">Generate</button>
+        <button id="generate" onclick="createWithHtmlTable(getInputValueAsNumber('rows'), getInputValueAsNumber('cols'), getInputValueAsNumber('highlight'))">Generate TABLE!</button>
     </div>
-
-
     <div id="output"></div>
 </section>
 
