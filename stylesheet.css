@@ -50,20 +50,24 @@ section.container {
         }
     }
 
-    #output {
-        overflow: scroll;
-        max-width: 90vw;
-        max-height: 60vh;
+    div.table {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: space-between;
+        box-shadow: 1px 1px 3px black;
+        padding: 4px;
 
-        table, th, td {
-            border: 1px solid black;
-            border-collapse: collapse;
+        .t-row {
+            display: flex;
+            justify-content: space-between;
         }
-            td {
-                padding: 2px;
-                text-align: center;
-                color: pink;
-            }
-    }
 
+        .t-data {
+            border: 1px solid black;
+            text-align: center;
+            padding: 4px;
+            width: 1.25em;
+        }
+    }
 }

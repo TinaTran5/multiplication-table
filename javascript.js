@@ -11,19 +11,20 @@ function getColumnsDesired() {
 function createWithHtmlTable(rows, cols) {
     let string
     if (rows && cols) { // if rows/columns are provided
-        string = "<table>\n" // build table
+        string = "<div class='table'>\n"
 
         for (let row = 1; row <= rows; row++) {
-            string += "<tr>\n" // start row
+            string += "<div class='t-row'>\n" // start row
 
             for (let col = 1; col <= cols; col++) {
-                string += "<td>" // start cell
+                string += "<div class='t-data'>" // start cell
                 string += row * col // content
-                string += "</td>\n" // end cell
+                string += "</div>\n" // end cell
             }
-            string += "</tr>\n" // end row
+            string += "</div>\n" // end row
         }
-        string += "</table>\n" // end table
+        string += "</div>\n" // end table
+
     } else {
         string = 'Provide some inputs'
     }
