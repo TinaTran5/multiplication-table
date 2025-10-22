@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="94cf7e1d-1c8e-4845-a3a3-3d2a4c776625" name="Changes" comment="build initial routing and WIP on the page itself">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/prettier.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/.prettierrc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/.vscode/extensions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/jsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/public/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/App.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/__tests__/App.spec.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/router.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/router/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/views/AboutMe.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/views/Home.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/views/MultiplicationTable.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/vite.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/vitest.config.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/multiplication-table.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/flexbox-table-example.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/forms-review.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/javascript.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/stylesheet.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/table-review.html" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="HTML File" />
+        <option value="JavaScript File" />
+        <option value="Vue Composition API Component" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="using-flexbox" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;TinaTran5&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/TinaTran5/multiplication-table.git&quot;,
+    &quot;accountId&quot;: &quot;609fec04-75e6-41f5-b38f-b30113598eaf&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="334OabgJFe5475sHbtxycASZgsL" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Node.js.javascript.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;using-vue-3&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;prettierjs.PrettierConfiguration.Package&quot;: &quot;/Users/tinat/Desktop/gdes_5432/multiplication-table/vue-project/node_modules/prettier&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;vue.recent.templates&quot;: [
+      &quot;Vue Composition API Component&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-WS-243.26053.12" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="94cf7e1d-1c8e-4845-a3a3-3d2a4c776625" name="Changes" comment="" />
+      <created>1758572941466</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758572941466</updated>
+      <workItem from="1758572942547" duration="9465000" />
+      <workItem from="1759178573134" duration="12735000" />
+      <workItem from="1759954097639" duration="7319000" />
+      <workItem from="1760329574913" duration="5816000" />
+      <workItem from="1760558395380" duration="7318000" />
+      <workItem from="1760990513899" duration="6062000" />
+      <workItem from="1760996605553" duration="1679000" />
+      <workItem from="1761164486014" duration="3561000" />
+      <workItem from="1761168301370" duration="810000" />
+    </task>
+    <task id="LOCAL-00001" summary="Implemented Multiplication Table Generator">
+      <option name="closed" value="true" />
+      <created>1759349612162</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759349612162</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Cleaned up table">
+      <option name="closed" value="true" />
+      <created>1759351892803</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759351892803</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Added highlight functionality :)">
+      <option name="closed" value="true" />
+      <created>1759355917481</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759355917481</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Replace duplicate methods">
+      <option name="closed" value="true" />
+      <created>1759955761036</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1759955761036</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Created README file">
+      <option name="closed" value="true" />
+      <created>1759956885124</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1759956885124</updated>
+    </task>
+    <task id="LOCAL-00006" summary="flexbox table example">
+      <option name="closed" value="true" />
+      <created>1759960176432</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1759960176432</updated>
+    </task>
+    <task id="LOCAL-00007" summary="implemented multiplication table layout using flexbox">
+      <option name="closed" value="true" />
+      <created>1760341626035</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1760341626035</updated>
+    </task>
+    <task id="LOCAL-00008" summary="implemented multiplication table layout using flexbox">
+      <option name="closed" value="true" />
+      <created>1760341630453</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1760341630453</updated>
+    </task>
+    <task id="LOCAL-00009" summary="fix stylesheet">
+      <option name="closed" value="true" />
+      <created>1760342202176</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1760342202176</updated>
+    </task>
+    <task id="LOCAL-00010" summary="fixed better function and added highlight">
+      <option name="closed" value="true" />
+      <created>1760559840849</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1760559840849</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Implemented Multiplication Table Generator" />
+    <MESSAGE value="Cleaned up table" />
+    <MESSAGE value="Added highlight functionality :)" />
+    <MESSAGE value="Replace duplicate methods" />
+    <MESSAGE value="Created README file" />
+    <MESSAGE value="flexbox table example" />
+    <MESSAGE value="implemented multiplication table layout using flexbox" />
+    <MESSAGE value="fix stylesheet" />
+    <MESSAGE value="fixed better function and added highlight" />
+    <MESSAGE value="build initial routing and WIP on the page itself" />
+    <option name="LAST_COMMIT_MESSAGE" value="build initial routing and WIP on the page itself" />
+  </component>
+</project>
