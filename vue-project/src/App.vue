@@ -24,36 +24,46 @@
 </template>
 
 <style scoped>
+h1 {
+  text-align: center;
+}
 section.web-app-container {
-  min-width: 80%;
+  max-width: 80%;
   border: 1px solid black;
   margin: 0 auto;
-
-  section.page-content {
-    background-color: lightgray;
-  }
 
   header {
     nav {
       display: flex;
+      gap: 15px;
       justify-content: center;
-      gap: 1em;
+      /* code here would apply to the contents of nav (like the links) */
 
       a {
         text-decoration: none;
-        /* only apply to a tags that are inside the nav and header and have the class */
 
         &.router-link-active {
           font-weight: bold;
+          text-decoration: underline;
+          }
         }
       }
     }
-  }
+
+  section.page-content {
+    margin: 10px 0;
+    background-color: lightgray;
+    padding: 20px;
+    }
 
   footer {
     p {
       text-align: center;
+      }
     }
-  }
 }
 </style>
+<!--<script setup lang="ts">-->
+<!--import MultiplicationTable from "./views/MultiplicationTable.vue";-->
+<!--</script>-->
+
