@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="94cf7e1d-1c8e-4845-a3a3-3d2a4c776625" name="Changes" comment="">
+    <list default="true" id="94cf7e1d-1c8e-4845-a3a3-3d2a4c776625" name="Changes" comment="add highlight">
+      <change afterPath="$PROJECT_DIR$/vue-project/src/components/Navbar.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/components/input.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/vue-project/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/vue-project/src/App.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vue-project/src/views/MultiplicationTable.vue" beforeDir="false" afterPath="$PROJECT_DIR$/vue-project/src/views/MultiplicationTable.vue" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -109,7 +110,7 @@
       <workItem from="1760996605553" duration="1679000" />
       <workItem from="1761164486014" duration="3561000" />
       <workItem from="1761168301370" duration="2354000" />
-      <workItem from="1761595516602" duration="2545000" />
+      <workItem from="1761595516602" duration="3259000" />
     </task>
     <task id="LOCAL-00001" summary="Implemented Multiplication Table Generator">
       <option name="closed" value="true" />
@@ -199,7 +200,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761169176048</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="add highlight">
+      <option name="closed" value="true" />
+      <created>1761598278924</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1761598278924</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -240,6 +249,7 @@
     <MESSAGE value="fixed better function and added highlight" />
     <MESSAGE value="build initial routing and WIP on the page itself" />
     <MESSAGE value="added aboutme page and basic multiplication table" />
-    <option name="LAST_COMMIT_MESSAGE" value="added aboutme page and basic multiplication table" />
+    <MESSAGE value="add highlight" />
+    <option name="LAST_COMMIT_MESSAGE" value="add highlight" />
   </component>
 </project>
