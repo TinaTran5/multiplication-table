@@ -1,12 +1,13 @@
 <script setup>
-
+  import MyButton from "@/components/MyButton.vue";
 </script>
 
 <template>
   <nav>
-    <router-link :to="{ name: 'Home'}">Home</router-link> |
-    <router-link :to="{ name: 'MultiplicationTable'}">Multiplication Table</router-link> |
-    <router-link :to="{ name: 'AboutMe'}">About Me</router-link>
+    <my-button link-text="Home" route-name="Home" theme="primary"/>
+    <my-button link-text="About Me" route-name="AboutMe"/>
+    <my-button link-text="Multiplication Table" route-name="MultiplicationTable"/>
+    <my-button link-text="Portfolio" route-name="Portfolio"/>
   </nav>
 </template>
 
@@ -15,6 +16,7 @@ nav {
   display: flex;
   gap: 15px;
   justify-content: center;
+  align-items: center;
   /* code here would apply to the contents of nav (like the links) */
 
   a {

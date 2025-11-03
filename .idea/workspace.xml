@@ -4,11 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="94cf7e1d-1c8e-4845-a3a3-3d2a4c776625" name="Changes" comment="add highlight">
-      <change afterPath="$PROJECT_DIR$/vue-project/src/components/Navbar.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/vue-project/src/components/input.vue" afterDir="false" />
+    <list default="true" id="94cf7e1d-1c8e-4845-a3a3-3d2a4c776625" name="Changes" comment="abstracted nav into component and nav in footer">
+      <change afterPath="$PROJECT_DIR$/vue-project/src/components/MyButton.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/data/portfolio.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/views/portfolio/AllItems.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vue-project/src/views/portfolio/PortfolioItemDetails.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vue-project/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/vue-project/src/App.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vue-project/src/components/Navbar.vue" beforeDir="false" afterPath="$PROJECT_DIR$/vue-project/src/components/Navbar.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vue-project/src/components/input.vue" beforeDir="false" afterPath="$PROJECT_DIR$/vue-project/src/components/Inputs.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vue-project/src/router.js" beforeDir="false" afterPath="$PROJECT_DIR$/vue-project/src/router.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,6 +25,7 @@
         <option value="CSS File" />
         <option value="HTML File" />
         <option value="JavaScript File" />
+        <option value="tsconfig.json" />
         <option value="Vue Composition API Component" />
       </list>
     </option>
@@ -110,7 +115,9 @@
       <workItem from="1760996605553" duration="1679000" />
       <workItem from="1761164486014" duration="3561000" />
       <workItem from="1761168301370" duration="2354000" />
-      <workItem from="1761595516602" duration="3259000" />
+      <workItem from="1761595516602" duration="6904000" />
+      <workItem from="1762059451840" duration="1841000" />
+      <workItem from="1762204750252" duration="4436000" />
     </task>
     <task id="LOCAL-00001" summary="Implemented Multiplication Table Generator">
       <option name="closed" value="true" />
@@ -208,7 +215,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761598278924</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="abstracted nav into component and nav in footer">
+      <option name="closed" value="true" />
+      <created>1761599518168</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1761599518168</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -250,6 +265,18 @@
     <MESSAGE value="build initial routing and WIP on the page itself" />
     <MESSAGE value="added aboutme page and basic multiplication table" />
     <MESSAGE value="add highlight" />
-    <option name="LAST_COMMIT_MESSAGE" value="add highlight" />
+    <MESSAGE value="abstracted nav into component and nav in footer" />
+    <option name="LAST_COMMIT_MESSAGE" value="abstracted nav into component and nav in footer" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/vue-project/src/components/MyButton.vue</url>
+          <line>28</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
